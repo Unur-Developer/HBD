@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Чамд зориулав ✨</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:linear-gradient(170deg,#141233,#3b2255 60%,#7a3b63);color:#fff6ee;font-family:Lora,Georgia,serif;-webkit-tap-highlight-color:transparent;text-align:center;overflow-x:hidden}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+section{display:none;position:relative;min-height:100vh;padding:32px 20px;flex-direction:column;align-items:center;justify-content:center;gap:22px}
+section.on{display:flex;animation:in .9s ease}
+@keyframes in{from{opacity:0;transform:translateY(18px)}}
+h1{font-size:clamp(26px,8vw,42px);font-weight:400;line-height:1.3}
+p{line-height:1.7;max-width:420px}
+.small{opacity:.75;font-size:15px}
+button{font:inherit;cursor:pointer;border:0;border-radius:40px;padding:13px 28px;background:#ffd7a8;color:#3b2255}
+button:focus-visible{outline:3px solid #fff}
+.env{background:none;padding:0;width:240px;height:160px;position:relative;border-radius:8px;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.env i{position:absolute;inset:0;background:#f4d6c0;border-radius:8px;box-shadow:0 18px 40px #0006}
+.env i+i{background:#e9bfa6;clip-path:polygon(0 0,50% 60%,100% 0);box-shadow:none}
+.env b{position:absolute;left:96px;top:70px;font-size:46px;color:#c0395a}
+.letter{background:#fff8ef;color:#3d2a3a;border-radius:10px;padding:28px 22px;max-width:440px;text-align:left;box-shadow:0 18px 40px #0006}
+.letter p{margin-bottom:14px}
+.cake{position:relative;width:230px;height:190px;margin-top:20px}
+.layer{position:absolute;left:0;right:0;bottom:0;height:70px;background:#e98aa0;border-radius:14px}
+.layer.top{left:28px;right:28px;bottom:66px;height:58px;background:#f7b2bd}
+.layer::before{content:"";position:absolute;left:0;right:0;top:0;height:18px;background:#fff1e4;border-radius:14px}
+.candle{position:absolute;bottom:122px;width:28px;height:62px;background:none;padding:0;border-radius:0}
+.candle::before{content:"";position:absolute;left:10px;bottom:0;width:8px;height:38px;border-radius:3px;background:repeating-linear-gradient(45deg,#fff 0 5px,#8fb8ff 5px 10px)}
+.flame{position:absolute;left:7px;top:0;width:14px;height:22px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;background:#ffcf4a;box-shadow:0 0 22px 8px #ffb34766;animation:flick .25s infinite alternate}
+@keyframes flick{to{transform:scale(.88,1.1) rotate(3deg)}}
+.out .flame{display:none}
+.stars{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;max-width:340px}
+.stars button{width:58px;height:58px;padding:0;background:#ffffff1c;color:#ffd7a8;font-size:28px}
+.stars button.seen{background:#ffd7a8;color:#3b2255}
+#wish{min-height:84px;font-size:19px}
+.hide{visibility:hidden}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+h1{font-family:Caveat,Lora,cursive;font-weight:700;font-size:clamp(40px,12vw,58px);line-height:1.1;text-shadow:0 0 28px #ffd7a855}
+button{box-shadow:0 8px 24px #0004;transition:transform .2s}
+button:active{transform:scale(.94)}
+.env,.candle,.sky5 button{box-shadow:none}
+.env i{background:linear-gradient(160deg,#fbe4d2,#eec3ac)}
+.env i+i{background:linear-gradient(#e7b39c,#dc9f8a);transform-origin:top;transition:transform .6s}
+.env b{left:92px;top:68px;width:56px;height:56px;line-height:56px;font-size:28px;border-radius:50%;background:#b8324f;color:#ffe3d6;box-shadow:0 4px 10px #0005;transition:.4s}
+.env.opening{animation:none}
+.env.opening i+i{transform:scaleY(-1)}
+.env.opening b{opacity:0;transform:scale(1.8)}
+.letter{font-family:Caveat,Lora,cursive;font-size:23px;background:repeating-linear-gradient(#fff9f0 0 33px,#f0ddd0 33px 34px);border-radius:18px}
+.letter p{line-height:34px;margin-bottom:34px}
+.letter p:last-child{margin:0;text-align:right;font-weight:700;color:#b8324f}
+.on .letter p{animation:in 1s ease both}
+.sky5{position:relative;width:300px;height:270px}
+.sky5 svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#ffd7a8;stroke-width:2;stroke-linejoin:round}
+.sky5 path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.4s ease;filter:drop-shadow(0 0 6px #ffb3a7)}
+.sky5.done path{stroke-dashoffset:0}
+.sky5 button{position:absolute;width:52px;height:52px;margin:-26px;padding:0;background:#4a2c63;border:1px solid #ffd7a888;color:#ffd7a8;font-size:24px;animation:glow 2s ease-in-out infinite}
+.sky5 button.seen{background:#ffd7a8;color:#b8324f;animation:none;box-shadow:0 0 20px #ffd7a8}
+@keyframes glow{50%{box-shadow:0 0 18px #ffd7a8aa}}
+#wish{font-family:Caveat,Lora,cursive;font-size:28px;line-height:1.3}
+.moon{width:96px;height:96px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fffdf4,#ffe0b0);box-shadow:0 0 50px 14px #ffd7a855;animation:float 5s ease-in-out infinite}
+.heart{position:fixed;pointer-events:none;animation:rise 1.4s ease-out forwards;font-size:20px}
+@keyframes rise{to{transform:translateY(-90px) scale(1.5);opacity:0}}
+#dots{position:fixed;top:14px;left:0;right:0;display:flex;justify-content:center;gap:8px;z-index:2}
+#dots i{width:7px;height:7px;border-radius:9px;background:#fff4;transition:.4s}
+#dots i.on{width:24px;background:#ffd7a8}
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas>
+<div id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+
+<section class="on" id="s1">
+  <h1><span class="name"></span>,<br>чамд захиа ирлээ</h1>
+  <button class="env" id="open" aria-label="Захидал нээх"><i></i><i></i><b>♥</b></button>
+  <p class="small">Дугтуй дээр дараарай</p>
+</section>
+
+<section id="s2">
+  <div class="letter" id="letter"></div>
+  <button data-go="s3">Чамд бялуу байна 🎂</button>
+</section>
+
+<section id="s3">
+  <h1>Нүдээ аниад<br>хүсэл шивнээрэй</h1>
+  <div class="cake" id="cake">
+    <div class="layer"></div><div class="layer top"></div>
+    <button class="candle" style="left:55px" aria-label="Лаа унтраах"><span class="flame"></span></button>
+    <button class="candle" style="left:101px" aria-label="Лаа унтраах"><span class="flame"></span></button>
+    <button class="candle" style="left:147px" aria-label="Лаа унтраах"><span class="flame"></span></button>
+  </div>
+  <p class="small" id="hint">Лаан дээр дарж унтраа, эсвэл үнэхээр үлээ</p>
+  <button id="mic">🎤 Үлээж унтраах</button>
+  <button class="hide" id="next" data-go="s4">Бас нэг зүйл бий</button>
+</section>
+
+<section id="s4">
+  <h1>Чамд зориулсан<br>таван од</h1>
+  <p class="small">Од бүрийг нээгээрэй</p>
+  <div class="sky5" id="stars"><svg viewBox="0 0 300 270" aria-hidden="true"><path pathLength="1" d="M150 75C190 5 280 25 270 100C262 165 195 205 150 245C105 205 38 165 30 100C20 25 110 5 150 75Z"/></svg></div>
+  <p id="wish" aria-live="polite"></p>
+  <button class="hide" id="last" data-go="s5">Сүүлчийн нэг зүйл</button>
+</section>
+
+<section id="s5">
+  <div class="moon" aria-hidden="true"></div>
+  <h1>Битгий<br>гуниглаарай</h1>
+  <p>Хэцүү зүйлс тохиолдсон ч сайн сайхныг бодож, хүсэж яваарай. Хэцүү бүхэн ард үлдэх цаг ирнэ🤍</p>
+  <p style="font-size:24px">Төрсөн өдрийн мэнд,<br>Номуунаа минь ✨</p>
+  <button data-go="s1">Дахин үзэх</button>
+</section>
+
+<script>
+/* ===== ЭНДЭЭС ӨӨРИЙНХӨӨРӨӨ ЗАСААРАЙ ===== */
+const NAME = "Номуунзаяа";
+const LETTER = [
+  "Төрсөн өдрийн мэнд хүргэе🤍",
+  "Өнөөдөр хажууд чинь байж чадахгүй болохоор энэ жижигхэн сайтыг чамд зориулж хийлээ.",
+  "Ингээд 18 нас хүрж байна. Энэ насандаа, энэ жил илүү их инээмсэглэж илүү их баярлаж, бага ядарж, эрт унтаж амраарай.",
+  "Эргээд бодоход ганцаардаж төөрөлдчихсөн байсан үед минь нэг жижигхэн охин гарж ирээд амьдралыг минь илүү гэрэлтэй бас өнгөлөг болгож өгжээ. Би муухай аашилж байсан ч намайг гэдэг байсан тэр их сэтгэлд чинь үнэхээр их дассан биз... явахаас чинь өмнө чамтай уулзсан тэр орой, гомдож, уурласан байсан ч чиний инээмсэглэлийг хараад л тэр бүх гомдол ор мөргүй арилчихсан.",
+  "Энэ жил чамд хамгийн сайн сайхныг хүсье🤍"
+];
+const SIGN = "— Өнөрбаяраас";
+const WISHES = [
+  "Баяр жаргалтай байж үргэлж инээмсэглээрэй.",
+  "Эхэлсэн бүхэн чинь бүтэмжтэй байг.",
+  "Бага ядраасай.",
+  "Эрүүл энх байгаасай.",
+  "Дараагийн төрсөн өдрөөр чинь хамт байх юмсан."
+];
+/* ========================================= */
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+$$(".name").forEach(e => e.textContent = NAME);
+["Номуунаа-д", ...LETTER, SIGN].forEach(t => {
+  const p = document.createElement("p"); p.textContent = t; $("#letter").append(p);
+});
+
+let stream, audio;
+function go(id){
+  stopMic();
+  if(id === "s1") reset();
+  $$("section").forEach(s => s.classList.toggle("on", s.id === id));
+  $$("#dots i").forEach((d,i) => d.classList.toggle("on", "s"+(i+1) === id));
+  scrollTo(0,0);
+}
+$("#open").onclick = e => {
+  const env = e.currentTarget; env.classList.add("opening");
+  setTimeout(() => { env.classList.remove("opening"); go("s2"); }, 800);
+};
+$$("#letter p").forEach((p,i) => p.style.animationDelay = i*.6 + "s");
+addEventListener("pointerdown", e => {
+  const h = document.createElement("span"); h.className = "heart"; h.textContent = "🤍";
+  h.style.left = e.clientX-10 + "px"; h.style.top = e.clientY-20 + "px";
+  document.body.append(h); setTimeout(() => h.remove(), 1400);
+});
+$$("[data-go]").forEach(b => b.onclick = () => go(b.dataset.go));
+
+const candles = $$(".candle");
+function blow(c){
+  c.classList.add("out");
+  if(candles.every(x => x.classList.contains("out"))){
+    stopMic();
+    $("#hint").textContent = "Хүсэл чинь биелэх болтугай ✨";
+    $("#mic").classList.add("hide");
+    $("#next").classList.remove("hide");
+    burst();
+  }
+}
+candles.forEach(c => c.onclick = () => blow(c));
+
+function stopMic(){
+  if(stream) stream.getTracks().forEach(t => t.stop());
+  if(audio) audio.close();
+  stream = audio = null;
+}
+$("#mic").onclick = async () => {
+  if(stream) return;
+  try{
+    const s = await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+    if(!$("#s3").classList.contains("on") || stream){ s.getTracks().forEach(t => t.stop()); return; }
+    stream = s;
+    audio = new (window.AudioContext || window.webkitAudioContext)();
+    await audio.resume();
+    const an = audio.createAnalyser(); audio.createMediaStreamSource(s).connect(an);
+    const data = new Uint8Array(an.fftSize); let loud = 0;
+    $("#hint").textContent = "Одоо утас руугаа үлээгээрэй 🌬️";
+    (function listen(){
+      if(stream !== s) return;
+      an.getByteTimeDomainData(data);
+      const v = Math.sqrt(data.reduce((a,x) => a + (x-128)**2, 0) / data.length);
+      loud = v > 15 ? loud + 1 : 0;
+      if(loud > 3){ candles.forEach(blow); return; }
+      requestAnimationFrame(listen);
+    })();
+  }catch(e){ stopMic(); $("#hint").textContent = "Лаан дээр дарж унтраагаарай"; }
+};
+
+const seen = new Set();
+WISHES.forEach((w,i) => {
+  const b = document.createElement("button");
+  b.textContent = "★"; const [x,y] = [[150,75],[270,100],[212,190],[88,190],[30,100]][i]; b.style.left = x+"px"; b.style.top = y+"px"; b.setAttribute("aria-label", "Од " + (i+1));
+  b.onclick = () => {
+    $("#wish").textContent = w; b.classList.add("seen"); seen.add(i);
+    if(seen.size === WISHES.length) $("#stars").classList.add("done");
+    if(seen.size === WISHES.length) $("#last").classList.remove("hide");
+  };
+  $("#stars").append(b);
+});
+
+function reset(){
+  candles.forEach(c => c.classList.remove("out"));
+  $("#hint").textContent = "Лаан дээр дарж унтраа, эсвэл үнэхээр үлээ";
+  $("#mic").classList.remove("hide"); $("#next").classList.add("hide");
+  seen.clear(); $("#stars").classList.remove("done"); $$("#stars button").forEach(b => b.classList.remove("seen"));
+  $("#wish").textContent = ""; $("#last").classList.add("hide");
+}
+
+/* тэнгэрийн од ба баярын цацраг */
+const cv = $("#sky"), g = cv.getContext("2d");
+let stars = [], bits = [];
+function size(){
+  cv.width = innerWidth; cv.height = innerHeight;
+  stars = Array.from({length:90}, () => [Math.random()*cv.width, Math.random()*cv.height, Math.random()*1.6+.3, Math.random()*6]);
+}
+function burst(){
+  for(let i=0;i<140;i++) bits.push({x:cv.width/2, y:cv.height*.4, vx:(Math.random()-.5)*11, vy:-Math.random()*10, c:`hsl(${Math.random()*360} 90% 72%)`});
+}
+function draw(t){
+  g.clearRect(0,0,cv.width,cv.height);
+  stars.forEach(([x,y,r,p]) => { g.globalAlpha = .45 + .4*Math.sin(t/700+p); g.fillStyle="#fff"; g.beginPath(); g.arc(x,y,r,0,7); g.fill(); });
+  g.globalAlpha = 1;
+  bits = bits.filter(b => b.y < cv.height);
+  bits.forEach(b => { b.vy += .2; b.x += b.vx; b.y += b.vy; g.fillStyle = b.c; g.fillRect(b.x,b.y,6,9); });
+  requestAnimationFrame(draw);
+}
+addEventListener("resize", size); size(); requestAnimationFrame(draw);
+</script>
+</body>
+</html>
